@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080B10" />
+    <meta
+      name="description"
+      content="A personal portfolio exploring the intersection of biology, gaming, and technology. Curious about the science of life, fascinated by the digital worlds we create."
+    />
+    <meta name="author" content="[YOUR NAME]" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="canonical" href="https://your-domain.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Between Biology & Beyond — [YOUR NAME]" />
+    <meta
+      property="og:description"
+      content="A personal portfolio at the intersection of biology, gaming, and technology."
+    />
+    <meta property="og:url" content="https://your-domain.com/" />
+    <meta property="og:image" content="https://your-domain.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Between Biology & Beyond — a dark green and cyan portfolio hero with a DNA helix."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Between Biology & Beyond — [YOUR NAME]" />
+    <meta
+      name="twitter:description"
+      content="A personal portfolio at the intersection of biology, gaming, and technology."
+    />
+    <meta name="twitter:image" content="https://your-domain.com/og-image.jpg" />
+
+    <title>Between Biology &amp; Beyond — [YOUR NAME]</title>
+
+    <script>
+      ;(function () {
+        try {
+          var stored = window.localStorage.getItem('bio-gaming-theme')
+          var theme = stored === 'light' ? 'light' : 'dark'
+          var root = document.documentElement
+          root.classList.toggle('dark', theme === 'dark')
+          root.classList.toggle('light', theme === 'light')
+          root.style.colorScheme = theme
+        } catch (error) {
+          document.documentElement.classList.add('dark')
+        }
+      })()
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "[YOUR NAME]",
+        "description": "Biology enthusiast, gamer, curious learner, and technology enthusiast.",
+        "url": "https://your-domain.com/",
+        "sameAs": ["https://instagram.com/YOUR_INSTAGRAM_ID"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

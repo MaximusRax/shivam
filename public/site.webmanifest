@@ -1,0 +1,17 @@
+{
+  "name": "Between Biology & Beyond — Portfolio",
+  "short_name": "Shivam",
+  "description": "A personal portfolio at the intersection of biology, gaming, and technology.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080B10",
+  "theme_color": "#080B10",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
